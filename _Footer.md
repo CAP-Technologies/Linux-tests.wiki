@@ -1,1 +1,1 @@
-Thankyou for reading this! If you have any ideas, start a pull request and/or read the CONTRIBUTING.md page. Thanks!
+Thank you for reading this! If you have any ideas, start a pull request and/or read the CONTRIBUTING.md page. Thanks!
