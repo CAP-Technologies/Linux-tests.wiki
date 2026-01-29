@@ -1,5 +1,5 @@
 Cinnamon – X11
----
+
 This is one of the most well-known Linux distros, and with good reason. I really enjoyed using it, and so do thousands of other people, which is probably why. The fact is, if you want something easy to use, familiar, and secure, Linux Mint is a very good choice. This is often known to be the perfect Windows switch, and you can really see why. It has the taskbar, the menu, the icons on the right – everything!
 ---
 Actually starting to use it, however, is more interesting. As it boots straight into a live image, no configuration is necessary, which makes it really easy to test. (I had to disable secure boot before it would work. Not recommended!) The only thing on the desktop was a link to install Linux Mint. If you want any sort of configuration, you need to go into settings, otherwise it stays with the default look (as in, there’s no dialogue box asking you what your name is or anything).
